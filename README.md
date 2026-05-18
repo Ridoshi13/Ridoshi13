@@ -26,7 +26,7 @@ Acredito que a Inteligência Artificial potencializa a engenharia humana. No meu
 ## Projetos em Destaque
 
 ### [Chatbot Inteligente](link-do-repositorio...)
-****Desenvolvimento de um Agente de IA Conversacional focado em Ética e Modularidade.**
+**Desenvolvimento de um Agente de IA Conversacional focado em Ética e Modularidade.**
 
 - **O Problema:** Empresas perdem clientes em potencial (*leads*) devido à demora no atendimento inicial ou por usarem robôs antigos baseados em regras rígidas, que não entendem variações de linguagem e irritam o usuário.
 - **A Solução:** Um chatbot dinâmico em Python que utiliza o modelo de linguagem Llama 3.3 via Groq API. Ele gerencia o histórico de conversas de forma nativa na memória, interpreta o contexto real de cada frase e segue regras éticas estritas (*System Prompt*) para garantir respostas seguras, humanizadas e sem alucinações.
