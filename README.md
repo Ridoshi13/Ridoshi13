@@ -25,11 +25,12 @@ Acredito que a Inteligência Artificial potencializa a engenharia humana. No meu
 
 ## Projetos em Destaque
 
-### [Nome do seu Chatbot Inteligente](link-do-repositorio)
-**Desenvolvimento de um Agente de IA Conversacional Automatizado.**
-- **O Problema:** Empresas perdem leads por demora no atendimento inicial ou respostas imprecisas de bots baseados em regras rígidas.
-- **A Solução:** Um chatbot dinâmico integrado a LLMs que compreende o contexto do usuário, utiliza técnicas de *Chain-of-Thought* para resolver problemas complexos e responde de forma humanizada.
-- **Tecnologias:** Python, LangChain, OpenAI API, GitHub Actions para testes automatizados.
+### [Chatbot Inteligente](link-do-repositorio...)
+****Desenvolvimento de um Agente de IA Conversacional focado em Ética e Modularidade.**
+
+- **O Problema:** Empresas perdem clientes em potencial (*leads*) devido à demora no atendimento inicial ou por usarem robôs antigos baseados em regras rígidas, que não entendem variações de linguagem e irritam o usuário.
+- **A Solução:** Um chatbot dinâmico em Python que utiliza o modelo de linguagem Llama 3.3 via Groq API. Ele gerencia o histórico de conversas de forma nativa na memória, interpreta o contexto real de cada frase e segue regras éticas estritas (*System Prompt*) para garantir respostas seguras, humanizadas e sem alucinações.
+- **Tecnologias:** Python, Groq SDK, Llama 3.3 (`llama-3.3-70b-versatile`), Python-dotenv (Segurança de Credenciais).
 
 ---
 
@@ -42,7 +43,7 @@ Acredito que a Inteligência Artificial potencializa a engenharia humana. No meu
 
 ---
 
-## Vamos nos conectar?
+## Vamos nos conectar
 
 - **LinkedIn:** Arthur Rodrigues Alves(www.linkedin.com/in/arthur-rodrigues-alves-685b2440b)
 - **E-mail:** arthurrodriguesalves30@gmail.com
